@@ -43,6 +43,9 @@ jobs:
           rm -rf android/app/src/main/res/mipmap-anydpi-v26 || true
           mkdir -p ~/.android
           gh release download llave-apk -p debug.keystore -D . 2>/dev/null || true
+          if [ -f debug.keystore ] && ! keytool -list -keystore debug.keystore -storepass android -alias androiddebugkey >/dev/null 2>&1; then
+            echo "Llave guardada invalida, se crea una nueva"; rm -f debug.keystore; gh release delete llave-apk -y --cleanup-tag 2>/dev/null || true
+          fi
           if [ ! -f debug.keystore ]; then
             keytool -genkeypair -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
             gh release create llave-apk debug.keystore --title "Llave de firma" --notes "Llave para que cada version de la app se instale sobre la anterior" --prerelease --latest=false || true
@@ -65,4 +68,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp android/app/build/outputs/apk/debug/app-debug.apk ../catalogo.apk
+          AS=$(ls $ANDROID_HOME/build-tools/*/apksigner | sort -V | tail -1)
+          ZA=$(ls $ANDROID_HOME/build-tools/*/zipalign | sort -V | tail -1)
+          unzip -tq ../catalogo.apk
+          $ZA -c 4 ../catalogo.apk
+          $AS verify --verbose ../catalogo.apk
+          ls -l ../catalogo.apk; sha256sum ../catalogo.apk
           gh release create "apk-${{ github.run_number }}" ../catalogo.apk --title "Catalogo ${{ github.run_number }}" --notes "APK del catalogo para clientes" --latest
