@@ -7011,12 +7011,12 @@
    "fotos": [
     "img/productos/s6i6mn3845q.webp"
    ],
-   "agotado": false,
+   "agotado": true,
    "nuevo": true,
    "ventas": 32,
    "masVendido": false,
    "destacado": false,
-   "visible": true,
+   "visible": false,
    "orden": 305
   },
   {
@@ -15932,7 +15932,7 @@
    "ventas": 58,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 709
   },
   {
