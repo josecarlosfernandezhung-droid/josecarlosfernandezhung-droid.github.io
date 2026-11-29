@@ -71,7 +71,7 @@
     "codigo": "USD",
     "nombre": "Dólar",
     "simbolo": "$",
-    "tasa": 0.0010416667,
+    "tasa": 0.001,
     "activa": true
    }
   ],
@@ -16463,9 +16463,9 @@
    "id": "s8eh16yawlq",
    "nombre": "Panel solar 620w",
    "categoria": "",
-   "precio": 163200,
+   "precio": 170000,
    "precioOferta": null,
-   "precioTransf": 326400,
+   "precioTransf": 340000,
    "precioOfertaTransf": null,
    "resumen": "Paneles Solares marca RONMA de 620W ,45.55v a 15A",
    "descripcion": "Paneles Solares marca RONMA de 620W ,45.55v a 15A",
