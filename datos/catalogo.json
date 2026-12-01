@@ -15927,12 +15927,12 @@
    "fotos": [
     "img/productos/wv7duzps1nu.webp"
    ],
-   "agotado": false,
+   "agotado": true,
    "nuevo": false,
    "ventas": 58,
    "masVendido": false,
    "destacado": false,
-   "visible": true,
+   "visible": false,
    "orden": 709
   },
   {
