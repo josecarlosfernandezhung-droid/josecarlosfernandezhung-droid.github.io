@@ -1303,8 +1303,8 @@
    "precioOferta": null,
    "precioTransf": 11600,
    "precioOfertaTransf": null,
-   "resumen": "",
-   "descripcion": "",
+   "resumen": "Cascos originales: una opción práctica y confiable. Disponible en Rojo, Rosado, Amarillo .",
+   "descripcion": "Cascos originales: una opción práctica y confiable. Disponible en Rojo, Rosado, Amarillo . Se vende por pzs.. Consulta disponibilidad y entrega por WhatsApp.",
    "foto": "img/productos/8wufltz7q1n.webp",
    "fotos": [
     "img/productos/8wufltz7q1n.webp",
@@ -11768,8 +11768,8 @@
    "precioOferta": null,
    "precioTransf": 3800,
    "precioOfertaTransf": null,
-   "resumen": "Solo queda de color negro ",
-   "descripcion": "Solo queda de color negro ",
+   "resumen": "Solo queda de color negro , se vende de 5 en 5 ",
+   "descripcion": "Solo queda de color negro , se vende de  5 en 5 ",
    "foto": "img/productos/yceoxayrscu.webp",
    "fotos": [
     "img/productos/yceoxayrscu.webp"
@@ -16475,7 +16475,7 @@
    "nuevo": false,
    "ventas": 0,
    "masVendido": false,
-   "destacado": false,
+   "destacado": true,
    "visible": true,
    "orden": 736
   },
