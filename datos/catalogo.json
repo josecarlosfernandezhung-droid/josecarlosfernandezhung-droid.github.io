@@ -1693,7 +1693,7 @@
    "ventas": 297,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 65
   },
   {
@@ -4663,7 +4663,7 @@
    "ventas": 50,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 199
   },
   {
@@ -5106,7 +5106,7 @@
    "ventas": 148,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 219
   },
   {
@@ -5839,7 +5839,7 @@
    "ventas": 0,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 252
   },
   {
@@ -7016,7 +7016,7 @@
    "ventas": 33,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 305
   },
   {
@@ -11507,12 +11507,12 @@
     "img/productos/t6a4bfhrpoa.webp",
     "img/productos/s8kfasmx9ft.webp"
    ],
-   "agotado": false,
+   "agotado": true,
    "nuevo": true,
    "ventas": 37,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 507
   },
   {
@@ -14611,7 +14611,7 @@
    "ventas": 33,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 646
   },
   {
