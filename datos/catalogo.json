@@ -15339,12 +15339,12 @@
    "fotos": [
     "img/productos/8u6iff8ucmb.webp"
    ],
-   "agotado": false,
+   "agotado": true,
    "nuevo": true,
    "ventas": 8,
    "masVendido": false,
    "destacado": false,
-   "visible": true,
+   "visible": false,
    "orden": 680
   },
   {
