@@ -18319,7 +18319,7 @@
    "ventas": 10,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 822
   },
   {
