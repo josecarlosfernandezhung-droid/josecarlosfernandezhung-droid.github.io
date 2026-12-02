@@ -5830,10 +5830,8 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "img/productos/d2mbweu9ctv.webp",
-   "fotos": [
-    "img/productos/d2mbweu9ctv.webp"
-   ],
+   "foto": "",
+   "fotos": [],
    "agotado": true,
    "nuevo": true,
    "ventas": 0,
