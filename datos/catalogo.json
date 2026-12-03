@@ -18376,8 +18376,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/wvt6l5z6ou0.webp",
+   "fotos": [
+    "img/productos/wvt6l5z6ou0.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 6,
