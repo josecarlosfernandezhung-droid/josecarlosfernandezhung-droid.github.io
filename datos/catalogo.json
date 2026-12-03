@@ -1627,7 +1627,7 @@
    "ventas": 2579,
    "masVendido": true,
    "destacado": false,
-   "visible": true,
+   "visible": false,
    "orden": 62
   },
   {
