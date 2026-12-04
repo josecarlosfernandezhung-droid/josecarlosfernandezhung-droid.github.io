@@ -16665,7 +16665,7 @@
    "foto": "",
    "fotos": [],
    "agotado": true,
-   "nuevo": true,
+   "nuevo": false,
    "ventas": 0,
    "masVendido": false,
    "destacado": false,
@@ -16687,7 +16687,7 @@
     "img/productos/skn0afonfui.webp"
    ],
    "agotado": true,
-   "nuevo": true,
+   "nuevo": false,
    "ventas": 6,
    "masVendido": false,
    "destacado": false,
