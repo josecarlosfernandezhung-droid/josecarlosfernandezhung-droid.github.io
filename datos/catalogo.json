@@ -10686,7 +10686,7 @@
    "ventas": 0,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 470
   },
   {
@@ -12922,7 +12922,7 @@
    "ventas": 0,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 570
   },
   {
@@ -13121,7 +13121,7 @@
    "ventas": 17,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 579
   },
   {
