@@ -3933,8 +3933,8 @@
    "precioOferta": null,
    "precioTransf": 2600,
    "precioOfertaTransf": null,
-   "resumen": "",
-   "descripcion": "",
+   "resumen": "Disco de desbaste para trabajos de ferretería. Un material gastable práctico para apoyar t",
+   "descripcion": "Disco de desbaste para trabajos de ferretería. Un material gastable práctico para apoyar tus labores de corte y acabado.",
    "foto": "img/productos/s5lvrw2uckz.webp",
    "fotos": [
     "img/productos/s5lvrw2uckz.webp"
@@ -14209,7 +14209,7 @@
    "ventas": 18,
    "masVendido": false,
    "destacado": false,
-   "visible": true,
+   "visible": false,
    "orden": 628
   },
   {
@@ -16475,7 +16475,7 @@
    "nuevo": false,
    "ventas": 0,
    "masVendido": false,
-   "destacado": true,
+   "destacado": false,
    "visible": true,
    "orden": 736
   },
