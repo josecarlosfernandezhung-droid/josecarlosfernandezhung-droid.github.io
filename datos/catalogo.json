@@ -18408,8 +18408,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/77rocu9jhpy.webp",
+   "fotos": [
+    "img/productos/77rocu9jhpy.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
@@ -18428,8 +18430,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/77riovhsbal.webp",
+   "fotos": [
+    "img/productos/77riovhsbal.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
