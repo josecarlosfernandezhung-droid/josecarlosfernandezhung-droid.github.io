@@ -8201,7 +8201,7 @@
    "nuevo": true,
    "ventas": 14,
    "masVendido": false,
-   "destacado": false,
+   "destacado": true,
    "visible": true,
    "orden": 358
   },
