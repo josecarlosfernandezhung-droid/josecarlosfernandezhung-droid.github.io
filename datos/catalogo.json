@@ -18556,8 +18556,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/l49uxap3qyx.webp",
+   "fotos": [
+    "img/productos/l49uxap3qyx.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
@@ -18576,8 +18578,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/kt5yqcis7ua.webp",
+   "fotos": [
+    "img/productos/kt5yqcis7ua.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
