@@ -759,7 +759,7 @@
   },
   {
    "id": "cq8ix7hv0pr",
-   "nombre": "Pluma recta de derrame zapatilla",
+   "nombre": "Pluma Recta de Derrame Zapatilla",
    "categoria": "859lmsl7k6u",
    "precio": 4000,
    "precioOferta": null,
@@ -767,8 +767,9 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "img/productos/s4l4j2h79o4.webp",
+   "foto": "img/productos/ktb57754aae.webp",
    "fotos": [
+    "img/productos/ktb57754aae.webp",
     "img/productos/s4l4j2h79o4.webp"
    ],
    "agotado": false,
@@ -1896,7 +1897,7 @@
   },
   {
    "id": "cq8j1breqwt",
-   "nombre": "Llavín picaporte",
+   "nombre": "Llavín Picaporte",
    "categoria": "",
    "precio": 5000,
    "precioOferta": null,
@@ -1904,8 +1905,9 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "img/productos/s4xu1f0xu35.webp",
+   "foto": "img/productos/kt2vc7rrsk3.webp",
    "fotos": [
+    "img/productos/kt2vc7rrsk3.webp",
     "img/productos/s4xu1f0xu35.webp"
    ],
    "agotado": false,
@@ -2183,7 +2185,7 @@
   },
   {
    "id": "cq8j24chwqf",
-   "nombre": "Chirriadora",
+   "nombre": "CHIRRIADORA",
    "categoria": "",
    "precio": 6000,
    "precioOferta": null,
@@ -3685,7 +3687,7 @@
   },
   {
    "id": "cq8j7o5pmym",
-   "nombre": "Freidora de aire",
+   "nombre": "Freidora de Aire",
    "categoria": "vqe6fseioyj",
    "precio": 46000,
    "precioOferta": null,
@@ -3927,7 +3929,7 @@
   },
   {
    "id": "cq8j89ym02s",
-   "nombre": "Disco debaste 115\"mm",
+   "nombre": "Disco Debaste 115\"mm",
    "categoria": "vqoar29dzwx",
    "precio": 1500,
    "precioOferta": null,
@@ -4261,7 +4263,7 @@
   },
   {
    "id": "cq8j961a25u",
-   "nombre": "Forro mueble",
+   "nombre": "Forro Mueble",
    "categoria": "",
    "precio": 45000,
    "precioOferta": null,
@@ -4712,7 +4714,7 @@
   },
   {
    "id": "cq8ja0jypa2",
-   "nombre": "Juego de sartén de inducción 3/pcs",
+   "nombre": "Juego de Sartén de inducción 3/pcs",
    "categoria": "",
    "precio": 11000,
    "precioOferta": null,
@@ -4888,7 +4890,7 @@
   },
   {
    "id": "cq8jbnxxddg",
-   "nombre": "Cepillo de dientes adulto",
+   "nombre": "Cepillo de Dientes adulto",
    "categoria": "",
    "precio": 200,
    "precioOferta": null,
@@ -5135,7 +5137,7 @@
   },
   {
    "id": "cq8jcohx2u9",
-   "nombre": "Termo pequeño",
+   "nombre": "Termo Pequeño",
    "categoria": "",
    "precio": 6000,
    "precioOferta": null,
@@ -5959,7 +5961,7 @@
   },
   {
    "id": "cq8jevibp0y",
-   "nombre": "Cuchillo 6\"",
+   "nombre": "Cuchillo",
    "categoria": "",
    "precio": 3000,
    "precioOferta": null,
@@ -7358,7 +7360,7 @@
   },
   {
    "id": "cq8ji7ver7l",
-   "nombre": "Juego 5 pozuelo plastico",
+   "nombre": "Juego 5 Pozuelo plastico",
    "categoria": "",
    "precio": 5800,
    "precioOferta": null,
@@ -8363,7 +8365,7 @@
   },
   {
    "id": "cq8jk1yetfl",
-   "nombre": "Pluma de jardín metálica 1/2",
+   "nombre": "Pluma de Jardín metálica 1/2",
    "categoria": "859lmsl7k6u",
    "precio": 1000,
    "precioOferta": null,
@@ -9873,7 +9875,7 @@
   },
   {
    "id": "cq8jolwc2md",
-   "nombre": "Cepillo de lavar madera",
+   "nombre": "Cepillo de Lavar madera",
    "categoria": "",
    "precio": 600,
    "precioOferta": null,
@@ -11859,7 +11861,7 @@
   },
   {
    "id": "cq8jtezg9qv",
-   "nombre": "Extension USB",
+   "nombre": "EXTENSION USB",
    "categoria": "",
    "precio": 6800,
    "precioOferta": null,
@@ -11872,8 +11874,7 @@
     "img/productos/ntzzg1yktzp.webp",
     "img/productos/ntyq9sooyz5.webp",
     "img/productos/ntxluq53tqq.webp",
-    "img/productos/skpe67iteh0.webp",
-    "img/productos/s8qbj161lzi.webp"
+    "img/productos/skpe67iteh0.webp"
    ],
    "agotado": false,
    "nuevo": true,
@@ -11993,7 +11994,7 @@
    "ventas": 43,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 528
   },
   {
@@ -15939,7 +15940,7 @@
    "ventas": 58,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 709
   },
   {
