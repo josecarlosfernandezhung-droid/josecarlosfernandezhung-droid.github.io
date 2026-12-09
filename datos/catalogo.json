@@ -13285,6 +13285,7 @@
    "foto": "img/productos/ktfvrbnemdh.webp",
    "fotos": [
     "img/productos/ktfvrbnemdh.webp",
+    "img/productos/ktfvsle5ahj.webp",
     "img/productos/s977xm8sk4h.webp",
     "img/productos/s97exckyw2i.webp"
    ],
@@ -18469,8 +18470,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/kszl2d735rs.webp",
+   "fotos": [
+    "img/productos/kszl2d735rs.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
