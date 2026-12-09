@@ -18512,8 +18512,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/kt2vb1hwqtw.webp",
+   "fotos": [
+    "img/productos/kt2vb1hwqtw.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
@@ -18532,8 +18534,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/kszmqvl188q.webp",
+   "fotos": [
+    "img/productos/kszmqvl188q.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
