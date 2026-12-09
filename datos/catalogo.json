@@ -18646,8 +18646,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/kt7tr34ngyk.webp",
+   "fotos": [
+    "img/productos/kt7tr34ngyk.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
@@ -18686,8 +18688,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/kszew1fn610.webp",
+   "fotos": [
+    "img/productos/kszew1fn610.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
@@ -18706,8 +18710,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/kt1e1v2i33t.webp",
+   "fotos": [
+    "img/productos/kt1e1v2i33t.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
