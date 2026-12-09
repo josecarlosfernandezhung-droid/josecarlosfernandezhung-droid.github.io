@@ -18603,7 +18603,8 @@
    "foto": "img/productos/kt4ectvb4nr.webp",
    "fotos": [
     "img/productos/kt4ectvb4nr.webp",
-    "img/productos/kt4cv1e87ca.webp"
+    "img/productos/kt4cv1e87ca.webp",
+    "img/productos/kt4cufawlb7.webp"
    ],
    "agotado": false,
    "nuevo": true,
@@ -18623,8 +18624,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/kt04y5ichho.webp",
+   "fotos": [
+    "img/productos/kt04y5ichho.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
