@@ -18776,8 +18776,11 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/kt9o00konz6.webp",
+   "fotos": [
+    "img/productos/kt9o00konz6.webp",
+    "img/productos/kt9pfhuvy4n.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
