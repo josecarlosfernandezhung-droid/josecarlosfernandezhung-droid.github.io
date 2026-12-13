@@ -223,13 +223,18 @@
    "id": "87s50bcrcxx",
    "nombre": "Tomacorrientes y Interruptores",
    "icono": "caja"
+  },
+  {
+   "id": "4xwzuckr3gv",
+   "nombre": "Extensiones",
+   "icono": "caja"
   }
  ],
  "productos": [
   {
    "id": "cq8iv7c9gtj",
    "nombre": "Cocina de inducción",
-   "categoria": "",
+   "categoria": "vqe6fseioyj",
    "precio": 14000,
    "precioOferta": null,
    "precioTransf": 28000,
@@ -295,7 +300,7 @@
   {
    "id": "cq8ivao3bju",
    "nombre": "Extensión de 5mts regleta negra",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 6500,
    "precioOferta": null,
    "precioTransf": 13000,
@@ -317,7 +322,7 @@
   {
    "id": "cq8ivcns29j",
    "nombre": "Extensión 3mts regleta gris",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 2950,
    "precioOferta": null,
    "precioTransf": 5900,
@@ -339,7 +344,7 @@
   {
    "id": "cq8iwbfz9mk",
    "nombre": "Extensión 10mts regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 6000,
    "precioOferta": null,
    "precioTransf": 12000,
@@ -361,7 +366,7 @@
   {
    "id": "cq8iwknpe7y",
    "nombre": "Extensión 15mts regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 10000,
    "precioOferta": null,
    "precioTransf": 20000,
@@ -383,7 +388,7 @@
   {
    "id": "cq8iw20aa0u",
    "nombre": "Extensión 30mts/100fts",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 12800,
    "precioOferta": null,
    "precioTransf": 25600,
@@ -405,7 +410,7 @@
   {
    "id": "cq8iwaxa777",
    "nombre": "Extensión 6mts simple",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 2800,
    "precioOferta": null,
    "precioTransf": 5600,
@@ -428,7 +433,7 @@
   {
    "id": "cq8iw1eijki",
    "nombre": "Extensión 1mts regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 2000,
    "precioOferta": null,
    "precioTransf": 4000,
@@ -450,7 +455,7 @@
   {
    "id": "cq8ix0uv04m",
    "nombre": "Extensión 1.8mts Regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 2500,
    "precioOferta": null,
    "precioTransf": 5000,
@@ -472,7 +477,7 @@
   {
    "id": "cq8ix05ug3r",
    "nombre": "Extensión 10fts Regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 2000,
    "precioOferta": null,
    "precioTransf": 4000,
@@ -1318,7 +1323,7 @@
    "nuevo": true,
    "ventas": 62,
    "masVendido": false,
-   "destacado": false,
+   "destacado": true,
    "visible": true,
    "orden": 48
   },
@@ -3750,7 +3755,7 @@
    "nuevo": true,
    "ventas": 36,
    "masVendido": false,
-   "destacado": false,
+   "destacado": true,
    "visible": true,
    "orden": 158
   },
@@ -4765,7 +4770,7 @@
   {
    "id": "cq8jbh1nl17",
    "nombre": "Plancha de pan",
-   "categoria": "",
+   "categoria": "vqe6fseioyj",
    "precio": 11500,
    "precioOferta": null,
    "precioTransf": 23000,
@@ -5856,7 +5861,7 @@
   {
    "id": "cq8jeozimet",
    "nombre": "Extensión 5mts regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 2400,
    "precioOferta": null,
    "precioTransf": 4800,
@@ -5901,7 +5906,7 @@
   {
    "id": "cq8jehi5gqz",
    "nombre": "Extensión 20mts regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 12000,
    "precioOferta": null,
    "precioTransf": 24000,
@@ -5925,7 +5930,7 @@
   {
    "id": "cq8je439a1m",
    "nombre": "Extensión 25mts regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 6500,
    "precioOferta": null,
    "precioTransf": 13000,
@@ -9065,7 +9070,7 @@
   {
    "id": "cq8jmbcfgwn",
    "nombre": "Cocina doble hornilla",
-   "categoria": "",
+   "categoria": "vqe6fseioyj",
    "precio": 11000,
    "precioOferta": null,
    "precioTransf": 22000,
@@ -10840,7 +10845,7 @@
   {
    "id": "cq8jqvi2s0t",
    "nombre": "Extensión 9 fts",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 2750,
    "precioOferta": null,
    "precioTransf": 5500,
@@ -11875,7 +11880,7 @@
   {
    "id": "cq8jtezg9qv",
    "nombre": "EXTENSION USB",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 6800,
    "precioOferta": null,
    "precioTransf": 13600,
@@ -11924,7 +11929,7 @@
   {
    "id": "cq8jtf0kzeh",
    "nombre": "Cable fotovoltaico calibre 10 rollo 100mts",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 190000,
    "precioOferta": null,
    "precioTransf": 380000,
@@ -12855,7 +12860,7 @@
   {
    "id": "cq8jwox141i",
    "nombre": "Manguera de agua",
-   "categoria": "",
+   "categoria": "vy6ixzzzmc1",
    "precio": 500,
    "precioOferta": null,
    "precioTransf": 1000,
@@ -13180,7 +13185,7 @@
    "nuevo": true,
    "ventas": 299,
    "masVendido": false,
-   "destacado": false,
+   "destacado": true,
    "visible": true,
    "orden": 581
   },
@@ -13887,7 +13892,7 @@
   {
    "id": "cq8jy1ajx6c",
    "nombre": "Infrarojo con sarten",
-   "categoria": "",
+   "categoria": "vqe6fseioyj",
    "precio": 28000,
    "precioOferta": null,
    "precioTransf": 56000,
@@ -14041,7 +14046,7 @@
   {
    "id": "cq8jzdh3xmd",
    "nombre": "Extension 25 fts",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 7000,
    "precioOferta": null,
    "precioTransf": 14000,
@@ -14418,7 +14423,7 @@
   {
    "id": "cq8k0qx52yw",
    "nombre": "Extension de 6mts",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 4800,
    "precioOferta": null,
    "precioTransf": 9600,
@@ -14642,7 +14647,7 @@
   {
    "id": "cq8k0iwuzc2",
    "nombre": "Extension 3mts regleta negra",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 5500,
    "precioOferta": null,
    "precioTransf": 11000,
@@ -14731,7 +14736,7 @@
   {
    "id": "cq8k03d1wtr",
    "nombre": "Juego de cubo 40pcs",
-   "categoria": "7zolkxq57oo",
+   "categoria": "4xwzuckr3gv",
    "precio": 6800,
    "precioOferta": null,
    "precioTransf": 13600,
@@ -14819,7 +14824,7 @@
   {
    "id": "cq8k0i7cbzn",
    "nombre": "Manguera plastica rollo",
-   "categoria": "",
+   "categoria": "vy6ixzzzmc1",
    "precio": 15000,
    "precioOferta": null,
    "precioTransf": 30000,
@@ -15213,7 +15218,7 @@
   {
    "id": "s8ego89x79v",
    "nombre": "Extensión de 4 mts sencilla",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 1900,
    "precioOferta": null,
    "precioTransf": 3800,
@@ -15395,7 +15400,7 @@
   {
    "id": "s8egqbtkj6e",
    "nombre": "Extensión 15ft regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 2500,
    "precioOferta": null,
    "precioTransf": 5000,
@@ -15963,7 +15968,7 @@
   {
    "id": "s8egu5nrwik",
    "nombre": "Extensión de 20mts simple",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 5700,
    "precioOferta": null,
    "precioTransf": 11400,
@@ -16023,7 +16028,7 @@
   {
    "id": "s8egvgq3ao5",
    "nombre": "Extensión 20 mts regleta",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 6500,
    "precioOferta": null,
    "precioTransf": 13000,
@@ -16502,7 +16507,7 @@
    "nuevo": false,
    "ventas": 0,
    "masVendido": false,
-   "destacado": false,
+   "destacado": true,
    "visible": true,
    "orden": 736
   },
@@ -16637,7 +16642,7 @@
   {
    "id": "9s1k32geegn",
    "nombre": "Extension de 8mts",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 6300,
    "precioOferta": null,
    "precioTransf": 12600,
@@ -16967,7 +16972,7 @@
   {
    "id": "mct6stg4d7x",
    "nombre": "Manguera plastica rollo 1\"",
-   "categoria": "",
+   "categoria": "vy6ixzzzmc1",
    "precio": 25000,
    "precioOferta": null,
    "precioTransf": 50000,
@@ -16989,7 +16994,7 @@
   {
    "id": "mct6s7mkbq9",
    "nombre": "Manguera plastica rollo 3/4",
-   "categoria": "",
+   "categoria": "vy6ixzzzmc1",
    "precio": 20000,
    "precioOferta": null,
    "precioTransf": 40000,
@@ -18573,7 +18578,7 @@
   {
    "id": "ea68hjakjwq",
    "nombre": "Extension USB grande",
-   "categoria": "",
+   "categoria": "4xwzuckr3gv",
    "precio": 7300,
    "precioOferta": null,
    "precioTransf": 14600,
@@ -18663,7 +18668,7 @@
   {
    "id": "ea68j3mflww",
    "nombre": "Manguera agua original",
-   "categoria": "",
+   "categoria": "vy6ixzzzmc1",
    "precio": 850,
    "precioOferta": null,
    "precioTransf": 1700,
