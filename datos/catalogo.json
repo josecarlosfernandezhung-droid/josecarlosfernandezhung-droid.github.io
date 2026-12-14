@@ -4153,12 +4153,12 @@
    "fotos": [
     "img/productos/7lxub0l6c08.webp"
    ],
-   "agotado": true,
+   "agotado": false,
    "nuevo": true,
    "ventas": 44,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 176
   },
   {
