@@ -1022,7 +1022,7 @@
   },
   {
    "id": "cq8j24chwqf",
-   "nombre": "CHIRRIADORA",
+   "nombre": "Chirriadora",
    "categoria": "7zolkxq57oo",
    "precio": 6000,
    "precioOferta": null,
@@ -2839,7 +2839,7 @@
   },
   {
    "id": "cq8jtezg9qv",
-   "nombre": "EXTENSION USB",
+   "nombre": "Extension Usb",
    "categoria": "4xwzuckr3gv",
    "precio": 6800,
    "precioOferta": null,
@@ -2849,11 +2849,7 @@
    "descripcion": "Regleta / estación de carga blanca con tomacorrientes de colores y puertos USB (USB-A y USB-C). Botón de encendido, cable blanco. Ideal para cargar celulares y conectar varios equipos. Venta por unidad.",
    "foto": "img/productos/ktcvb69rx0p.webp",
    "fotos": [
-    "img/productos/ktcvb69rx0p.webp",
-    "img/productos/ntzzg1yktzp.webp",
-    "img/productos/ntyq9sooyz5.webp",
-    "img/productos/ntxluq53tqq.webp",
-    "img/productos/skpe67iteh0.webp"
+    "img/productos/ktcvb69rx0p.webp"
    ],
    "agotado": false,
    "nuevo": true,
