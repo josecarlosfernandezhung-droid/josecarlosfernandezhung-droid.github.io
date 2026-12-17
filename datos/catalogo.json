@@ -19124,8 +19124,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/45ns0dgdh96.webp",
+   "fotos": [
+    "img/productos/45ns0dgdh96.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
