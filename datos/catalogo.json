@@ -15903,8 +15903,10 @@
    "precioOfertaTransf": null,
    "resumen": "Termo 1 Lts Grande. Artículo de cocina y menaje. Ideal para preparar y servir alimentos en",
    "descripcion": "Termo 1 Lts Grande. Artículo de cocina y menaje. Ideal para preparar y servir alimentos en el hogar. Venta por unidad.",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/4083e6ptl1m.webp",
+   "fotos": [
+    "img/productos/4083e6ptl1m.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
@@ -16369,8 +16371,9 @@
    "precioOfertaTransf": null,
    "resumen": "Bocina. Artículo de hogar y limpieza. Ideal para el mantenimiento diario de la casa. Venta",
    "descripcion": "Bocina. Artículo de hogar y limpieza. Ideal para el mantenimiento diario de la casa. Venta por unidad.",
-   "foto": "img/productos/s71oho18eli.webp",
+   "foto": "img/productos/40el2d21y6c.webp",
    "fotos": [
+    "img/productos/40el2d21y6c.webp",
     "img/productos/s71oho18eli.webp"
    ],
    "agotado": false,
