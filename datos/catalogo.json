@@ -19102,8 +19102,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/45gxemwt325.webp",
+   "fotos": [
+    "img/productos/45gxemwt325.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
