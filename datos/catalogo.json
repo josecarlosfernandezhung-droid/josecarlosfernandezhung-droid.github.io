@@ -4400,7 +4400,7 @@
   },
   {
    "id": "cq8jwtc4oki",
-   "nombre": "Brekera 16 Posiciones",
+   "nombre": "Brekera de 16 Posiciones",
    "categoria": "7uh90qd09je",
    "precio": 23000,
    "precioOferta": null,
@@ -4423,7 +4423,7 @@
   },
   {
    "id": "cq8k0cr3dck",
-   "nombre": "Brekera 18 Posiciones",
+   "nombre": "Brekera de 18 Posiciones",
    "categoria": "7uh90qd09je",
    "precio": 27000,
    "precioOferta": null,
@@ -4470,7 +4470,7 @@
   },
   {
    "id": "cq8jrt6a4ui",
-   "nombre": "Brekera 24 Posiciones",
+   "nombre": "Brekera de 24 Posiciones",
    "categoria": "7uh90qd09je",
    "precio": 42000,
    "precioOferta": null,
@@ -8520,7 +8520,7 @@
   },
   {
    "id": "cq8jgr4x6uj",
-   "nombre": "Destupidor de Baño",
+   "nombre": "Destupidor para Baño",
    "categoria": "vy6ixzzzmc1",
    "precio": 1500,
    "precioOferta": null,
@@ -10942,7 +10942,7 @@
   },
   {
    "id": "cq8jlpzpfgt",
-   "nombre": "Brocha 3\"",
+   "nombre": "Brocha de 3\"",
    "categoria": "87e3wwdnpsi",
    "precio": 1000,
    "precioOferta": null,
@@ -11031,7 +11031,7 @@
   },
   {
    "id": "cq8j8m8qaq2",
-   "nombre": "Rodillo Pintar 180mm",
+   "nombre": "Rodillo de Pintar 180mm",
    "categoria": "87e3wwdnpsi",
    "precio": 1600,
    "precioOferta": null,
@@ -13379,7 +13379,7 @@
   },
   {
    "id": "cq8j1n5264a",
-   "nombre": "Expansor Mecánico M8 10mm",
+   "nombre": "Expansor Mecánico M8",
    "categoria": "vqoar29dzwx",
    "precio": 380,
    "precioOferta": null,
@@ -14456,7 +14456,7 @@
   },
   {
    "id": "cq8jgzji1x1",
-   "nombre": "Tornillo MM 1/2\" SPC Cajita de 580",
+   "nombre": "Tornillo MM 1/2\" SPC",
    "categoria": "vqoar29dzwx",
    "precio": 15,
    "precioOferta": null,
@@ -14501,7 +14501,7 @@
   },
   {
    "id": "cq8jamr8nhn",
-   "nombre": "Tornillo Rosca Chapa 3\" Pulgada",
+   "nombre": "Tornillo Rosca Chapa 3 Pulgadas",
    "categoria": "vqoar29dzwx",
    "precio": 130,
    "precioOferta": null,
@@ -15718,7 +15718,7 @@
   },
   {
    "id": "cq8jlrfpuyt",
-   "nombre": "Plato",
+   "nombre": "Platos",
    "categoria": "bcg1xpfx599",
    "precio": 950,
    "precioOferta": null,
@@ -15895,7 +15895,7 @@
   },
   {
    "id": "s8egsuumggs",
-   "nombre": "Termo 1 Lts Grande",
+   "nombre": "Termo 1Lts Grande",
    "categoria": "bcg1xpfx599",
    "precio": 6500,
    "precioOferta": null,
@@ -16363,7 +16363,7 @@
   },
   {
    "id": "cq8jkaorjl6",
-   "nombre": "Bocina",
+   "nombre": "Bocina Bluetooth",
    "categoria": "ku09hkt9wax",
    "precio": 48000,
    "precioOferta": null,
@@ -17176,8 +17176,6 @@
    "foto": "img/productos/4152tqeg7ng.webp",
    "fotos": [
     "img/productos/4152tqeg7ng.webp",
-    "img/productos/e2rqprspj0f.webp",
-    "img/productos/e2rwjbi3qde.webp",
     "img/productos/4163eyoo79m.webp"
    ],
    "agotado": false,
@@ -17560,8 +17558,7 @@
    "descripcion": "Felpa de Limpiar. Artículo de hogar y limpieza. Ideal para el mantenimiento diario de la casa. Venta por unidad.",
    "foto": "img/productos/uq3wo8fre52.webp",
    "fotos": [
-    "img/productos/uq3wo8fre52.webp",
-    "img/productos/s6qfr27x4mv.webp"
+    "img/productos/uq3wo8fre52.webp"
    ],
    "agotado": false,
    "nuevo": true,
@@ -18307,7 +18304,7 @@
   },
   {
    "id": "cq8jj40fssg",
-   "nombre": "Reloj Pared",
+   "nombre": "Reloj de Pared",
    "categoria": "ku09hkt9wax",
    "precio": 5500,
    "precioOferta": null,
@@ -18315,9 +18312,9 @@
    "precioOfertaTransf": null,
    "resumen": "Reloj Pared. Artículo de hogar y limpieza práctico y funcional. Ideal para el mantenimient",
    "descripcion": "Reloj Pared. Artículo de hogar y limpieza práctico y funcional. Ideal para el mantenimiento diario de la casa. Venta por unidad.",
-   "foto": "img/productos/s6uq8vwonvo.webp",
+   "foto": "img/productos/bijl964pdnl.webp",
    "fotos": [
-    "img/productos/s6uq8vwonvo.webp"
+    "img/productos/bijl964pdnl.webp"
    ],
    "agotado": false,
    "nuevo": true,
@@ -19074,7 +19071,7 @@
   },
   {
    "id": "3kie181ayko",
-   "nombre": "Juego de cubre cama",
+   "nombre": "Juego de cubre Cama",
    "categoria": "",
    "precio": 20000,
    "precioOferta": null,
