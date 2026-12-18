@@ -5790,7 +5790,7 @@
    "foto": "",
    "fotos": [],
    "agotado": true,
-   "nuevo": true,
+   "nuevo": false,
    "ventas": 0,
    "masVendido": false,
    "destacado": false,
