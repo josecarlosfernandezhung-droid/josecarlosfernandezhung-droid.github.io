@@ -4754,7 +4754,7 @@
    "ventas": 185,
    "masVendido": false,
    "destacado": false,
-   "visible": true,
+   "visible": false,
    "orden": 203
   },
   {
@@ -14487,8 +14487,9 @@
    "precioOfertaTransf": null,
    "resumen": "Tornillo Rosca Chapa 1\" 10mm. Elemento de fijación o sujeción de calidad, ideal para const",
    "descripcion": "Tornillo Rosca Chapa 1\" 10mm. Elemento de fijación o sujeción de calidad, ideal para construcción, carpintería o mantenimiento. Disponible en ToTo Tools. Venta por unidad.",
-   "foto": "img/productos/s4v200co880.webp",
+   "foto": "img/productos/allwzfb8aox.webp",
    "fotos": [
+    "img/productos/allwzfb8aox.webp",
     "img/productos/s4v200co880.webp"
    ],
    "agotado": false,
