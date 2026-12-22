@@ -18936,7 +18936,8 @@
    "foto": "img/productos/312wo7qn3xe.webp",
    "fotos": [
     "img/productos/312wo7qn3xe.webp",
-    "img/productos/313zxgj592o.webp"
+    "img/productos/313zxgj592o.webp",
+    "img/productos/3154892wjct.webp"
    ],
    "agotado": false,
    "nuevo": true,
@@ -19268,8 +19269,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/31cew9p5kx8.webp",
+   "fotos": [
+    "img/productos/31cew9p5kx8.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
