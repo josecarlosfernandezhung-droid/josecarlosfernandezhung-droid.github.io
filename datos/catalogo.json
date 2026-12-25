@@ -19399,8 +19399,5 @@
  "firebase": {
   "url": "https://catalogo-7f269-default-rtdb.europe-west1.firebasedatabase.app",
   "slug": "totools"
- },
- "bq": [
-  "m1bd1a6e6b"
- ]
+ }
 }
