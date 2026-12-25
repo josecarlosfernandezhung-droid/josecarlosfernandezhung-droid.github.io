@@ -14459,7 +14459,7 @@
    "ventas": 210,
    "masVendido": false,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 644
   },
   {
@@ -14775,7 +14775,7 @@
    "ventas": 48451,
    "masVendido": true,
    "destacado": false,
-   "visible": false,
+   "visible": true,
    "orden": 658
   },
   {
