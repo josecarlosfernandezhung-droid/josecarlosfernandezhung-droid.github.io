@@ -18579,7 +18579,7 @@
    "ventas": 5,
    "masVendido": false,
    "destacado": false,
-   "visible": true,
+   "visible": false,
    "orden": 829
   },
   {
