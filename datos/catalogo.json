@@ -7894,8 +7894,9 @@
    "precioOfertaTransf": null,
    "resumen": "• Modelo: F6 • 4 velocidades • Batería de 20.000mAh • Tiene 3 niveles de luces LED y ganch",
    "descripcion": "• Modelo: F6 • 4 velocidades • Batería de 20.000mAh • Tiene 3 niveles de luces LED y gancho para colgar • Tiempo de funcionamiento: 12 a 60 horas (dependiendo la velocidad y si se usa girando) • Giran de 45° a 90° • Salida tipo C para cargar dispositivos (5V - 3Ah) • Tiempo de carga: 9 a 10 horas • Incluye: control remoto y cable para cargar • Dimensiones (cm): 27 alto x 10 ancho x 21 profundidad • ",
-   "foto": "img/productos/2y88wmufpy0.webp",
+   "foto": "img/productos/n5y0agzgbm1.webp",
    "fotos": [
+    "img/productos/n5y0agzgbm1.webp",
     "img/productos/2y88wmufpy0.webp"
    ],
    "agotado": false,
@@ -16012,7 +16013,7 @@
    "ventas": 95,
    "masVendido": false,
    "destacado": false,
-   "visible": true,
+   "visible": false,
    "orden": 714
   },
   {
