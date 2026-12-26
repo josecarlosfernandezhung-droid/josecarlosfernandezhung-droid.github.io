@@ -17335,7 +17335,7 @@
    "ventas": 121,
    "masVendido": false,
    "destacado": false,
-   "visible": true,
+   "visible": false,
    "orden": 773
   },
   {
