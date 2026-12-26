@@ -19411,8 +19411,10 @@
    "precioOfertaTransf": null,
    "resumen": "",
    "descripcion": "",
-   "foto": "",
-   "fotos": [],
+   "foto": "img/productos/hjs8h2gihjx.webp",
+   "fotos": [
+    "img/productos/hjs8h2gihjx.webp"
+   ],
    "agotado": false,
    "nuevo": true,
    "ventas": 0,
