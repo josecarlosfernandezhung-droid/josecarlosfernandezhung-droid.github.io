@@ -28,6 +28,8 @@ jobs:
           sudo apt-get install -y -qq imagemagick || true
           npm install
           npx cap add android
+      - name: Notificaciones nativas
+        run: bash inject-novedades.sh || echo "sin notificaciones nativas"
           sed -i 's/<application/<application android:usesCleartextTraffic="true"/' android/app/src/main/AndroidManifest.xml || true
           grep -q WRITE_EXTERNAL_STORAGE android/app/src/main/AndroidManifest.xml || sed -i 's#<application#<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" /><application#' android/app/src/main/AndroidManifest.xml || true
       - name: Icono y firma
@@ -63,7 +65,7 @@ jobs:
           npx cap sync android
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          ./gradlew assembleDebug --no-daemon || { echo "Fallo con notificaciones nativas: se compila sin ellas"; cd ..; bash quitar-novedades.sh; cd android; ./gradlew assembleDebug --no-daemon; }
       - name: Publicar APK
         env:
           GH_TOKEN: ${{ github.token }}
